@@ -1,0 +1,17 @@
+{
+  "name": "testcontainers-kafka-msw-repro",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Minimal reproduction of EPIPE errors when using MSW with testcontainers",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.18.3",
+  "dependencies": {
+    "@testcontainers/kafka": "^11.11.0",
+    "msw": "^2.12.7"
+  }
+}
